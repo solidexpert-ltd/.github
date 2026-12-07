@@ -67,16 +67,27 @@ All libraries are actively maintained for **Angular 22** with full documentation
 | 🎓 **One School** | Weekly study plan, lessons, tests, and parent dashboard | iOS, Android | [Web](https://1crm.io) · [Details](https://solid.expert/apps/1school) |
 | 🚗 **1CRM Pickup** | School pickup scheduling and optional school meal ordering | iOS, Android | [Web](https://1crm.io) · [Details](https://solid.expert/apps/pickup) |
 | 👩‍🏫 **1CRM Pickup Teacher** | Live school pickup queue for teachers and group coordinators | iOS, Android | [Web](https://1crm.io) · [Details](https://solid.expert/apps/teacher) |
+| 🚜 **Vstroyke Business** | Partner business cabinet for construction rental companies | iOS, Android | [Web](https://vstroyke.bel) · [Details](https://solid.expert/apps/vstroyke-business) |
+| 🛠️ **Minijob** | Local construction & home help micro-jobs marketplace | iOS, Android | [Web](https://vstroyke.bel) · [Details](https://solid.expert/apps/minijob) |
+| 📷 **1CRM Scanner** | Native camera invoice & receipt scanner with AI extraction | iOS, Android | [Web](https://tax.solid.expert) · [Details](https://solid.expert/apps/scanner) |
+| 🚘 **ZeeMate** | Connected Zeekr EV companion app & PWA | iOS, Android, PWA | [Web](https://pwa.zeemate.by) · [Details](https://solid.expert/apps/zeemate) |
+| 🚕 **NOX Passenger** | Ride-hailing passenger app — choose your exact vehicle | iOS, Android | [Details](https://solid.expert/apps/nox-passenger) |
+| 🧭 **NOX Driver** | Driver dispatch app with live map for NOX ride-hailing | iOS, Android | [Details](https://solid.expert/apps/nox-driver) |
+| 🔧 **ZIMAS** | Auto service client app in Lithuania — digital garage & booking | iOS, Android | [Details](https://solid.expert/apps/zimas) |
+| 👨‍👩‍👧‍👦 **AI Family Planner** | Shared family calendar, kids schedules, and AI daily planning | iOS, Android | [Details](https://solid.expert/apps/family-planner) |
 
 ---
 
 ## 🌐 Web Portals & Platforms
 
 - **[1CRM.io](https://1crm.io)** — Modular CRM, mail, tasks, accounting, and Site Constructor platform.
+- **[tax.solid.expert](https://tax.solid.expert)** — Automated EU & German bookkeeping, invoice OCR, and DATEV export platform.
 - **[eMap.by](https://emap.by)** — Electric vehicle charging station map and route planner.
 - **[1Portal.io](https://1portal.io)** — City guide, local services, certificates, and online booking.
 - **[Встройке.бел](https://vstroyke.bel)** & **[1construction.eu](https://1construction.eu)** — Construction equipment rental marketplaces and Archip AI guides.
 - **[Yammy Recipes](https://yammy.recipes)** — AI meal planner, recipes, and grocery lists.
+- **[Реквизиты.бел](https://xn--b1afhdbi4bw5f.xn--90ais)** — Verified Belarus company registry lookup by UNP.
+- **[ZeeMate](https://pwa.zeemate.by)** — Connected Zeekr EV companion, diagnostics, and EPC catalog.
 - **[1Estate.io](https://1estate.io)** & **[1car.io](https://1car.io)** — Real estate and automotive portals.
 
 ---
